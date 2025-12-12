@@ -1,0 +1,96 @@
+.card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  transition: box-shadow 0.2s;
+}
+
+.card:hover {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.type {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0;
+}
+
+.badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.badge.pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.badge.overdue {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.badge.completed {
+  background: #d1fae5;
+  color: #065f46;
+  font-size: 1rem;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.details p {
+  margin: 0;
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.month {
+  font-weight: 500;
+  color: #374151;
+}
+
+.dueDate,
+.filedDate {
+  color: #6b7280;
+}
+
+.daysInfo {
+  font-weight: 500;
+}
+
+.daysInfo.pending {
+  color: #d97706;
+}
+
+.daysInfo.overdue {
+  color: #dc2626;
+}
+
+.amount {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.arn {
+  font-family: monospace;
+  font-size: 0.8rem;
+  color: #6b7280;
+}

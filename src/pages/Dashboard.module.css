@@ -1,0 +1,63 @@
+.container {
+  min-height: 100vh;
+  background: #f9fafb;
+}
+
+.main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.section {
+  background: #f9fafb;
+}
+
+.sectionTitle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0 0 1rem 0;
+}
+
+.cardList {
+  display: flex;
+  flex-direction: column;
+}
+
+.newsSection {
+  background: #f9fafb;
+}
+
+.newsList {
+  display: flex;
+  flex-direction: column;
+}
+
+.loading,
+.noNews {
+  text-align: center;
+  color: #6b7280;
+  padding: 2rem;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+  .main {
+    padding: 1rem;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
